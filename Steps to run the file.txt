@@ -1,0 +1,32 @@
+How to Run the Lunar Calendar App 🌙
+====================================
+
+1. Make sure you have Python 3.8+ installed on your system.
+
+2. Install the required dependencies:
+   
+   " pip install streamlit astral "
+
+   streamlit → for the web UI.
+
+   astral → for moon phase calculations.
+
+3. Run the Streamlit app with the following command:
+
+   " streamlit run main.py "
+
+
+4. Once the server starts, Streamlit will provide a local URL such as:
+
+   Local URL: http://localhost:8501
+
+   Open this link in your browser to use the app.
+
+5. Explore the features:
+   - Select a date from the sidebar or calendar.
+   - View the moon phase, emoji, and illumination percentage.
+   - Navigate through months and years.
+   - Footer shows credits: By Pranava Harini P.
+
+Enjoy exploring the lunar phases! 🌕
+
